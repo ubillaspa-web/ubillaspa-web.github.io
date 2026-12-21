@@ -8,17 +8,19 @@
 <meta name="description" content="Comercializadora y Logística Ubilla SpA: perfumes árabes originales en Santa Cruz, Región de O'Higgins. Pedidos por WhatsApp, reparto a domicilio y envíos a todo Chile.">
 <link rel="icon" href="logo.png">
 <style>
-  :root { --fondo:#1d1033; --fondo2:#2a1748; --lila:#b89ce0; --lila-claro:#e9e0f7; --texto:#f4effb; --suave:#cbbbe6; }
+  :root { --fondo:#0a0a17; --fondo2:#16163a; --lila:#5b9dff; --lila-claro:#a9c8ff; --texto:#f2f4fb; --suave:#b9bfdc; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,"Segoe UI",Arial,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.6; }
   a { color:var(--lila); }
   .envoltura { max-width:1000px; margin:0 auto; padding:0 20px; }
-  header { background:linear-gradient(180deg,var(--fondo2),var(--fondo)); padding:28px 0 56px; text-align:center; }
-  header img.logo { width:96px; height:96px; border-radius:22px; }
+  header { background:radial-gradient(ellipse at center,#1b1a48 0%,var(--fondo) 70%); padding:28px 0 56px; text-align:center; }
+  header img.logo { width:220px; height:220px; border-radius:24px; }
+  section { border-top:0 !important; }
+  section::before { content:""; display:block; height:2px; max-width:960px; margin:0 auto 40px; background:linear-gradient(90deg,transparent,#3b6fe0,#7b4fd6,transparent); }
   h1 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; letter-spacing:.06em; font-size:clamp(2rem,6vw,3.4rem); margin:18px 0 6px; }
   .bajada { color:var(--suave); font-size:1.15rem; margin:0 0 28px; }
-  .boton { display:inline-block; background:var(--lila); color:#1d1033; font-weight:600; text-decoration:none; padding:14px 28px; border-radius:999px; font-size:1.1rem; }
-  .boton:hover { background:var(--lila-claro); }
+  .boton { display:inline-block; background:linear-gradient(90deg,#3b6fe0,#7b4fd6); color:#fff; font-weight:600; text-decoration:none; padding:14px 28px; border-radius:999px; font-size:1.1rem; }
+  .boton:hover { filter:brightness(1.15); }
   section { padding:44px 0; border-top:1px solid #3a2560; }
   h2 { font-family:Georgia,"Times New Roman",serif; font-weight:normal; font-size:1.7rem; margin:0 0 18px; color:var(--lila-claro); }
   .columnas { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:22px; }
@@ -41,7 +43,7 @@
 <header>
   <div class="envoltura">
     <img class="logo" src="logo.png" alt="Logo de Ubilla SPA">
-    <h1>UBILLA SPA</h1>
+    <h1 style="position:absolute;left:-9999px">Ubilla SpA</h1>
     <p class="bajada">Perfumes árabes originales · Santa Cruz, Región de O'Higgins, Chile</p>
     <a class="boton" href="https://wa.me/56971613691?text=Hola">Pide por WhatsApp · +56 9 7161 3691</a>
   </div>
